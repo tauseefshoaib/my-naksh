@@ -1,5 +1,7 @@
 # MyNaksh Frontend Assessment
 
+Screen recording link - https://drive.google.com/file/d/1HoNejXGP9VKIcgC7bxIk_nTb1iGjeieN/view?usp=sharing
+
 Interactive React Native chat prototype for the MyNaksh astrology session flow, built with Expo, Expo Router, React Native Gesture Handler, and Reanimated on the new architecture stack.
 
 ## Run the app
